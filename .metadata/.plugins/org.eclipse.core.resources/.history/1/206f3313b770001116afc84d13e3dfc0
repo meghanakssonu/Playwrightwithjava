@@ -1,0 +1,26 @@
+package basic.Java.Project;
+
+public class ThisCallingStatement {
+	
+	ThisCallingStatement()
+	{
+		this(10);
+		System.out.println("1st constructor");
+	}
+	ThisCallingStatement(int a)
+	{
+		System.out.println("2nd constructor");
+	}
+	ThisCallingStatement(String a)
+	{
+		System.out.println("3rd constructor");
+	}
+	
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		new ThisCallingStatement();
+
+	}
+
+}

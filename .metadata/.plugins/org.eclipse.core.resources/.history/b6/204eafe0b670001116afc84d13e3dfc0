@@ -1,0 +1,16 @@
+package basic.Java.Project;
+
+public class ThisCallingStatement {
+	
+	ThisCallingStatement()
+	{
+		System.out.println("1st constructor");
+	}
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+
+	}
+
+}
